@@ -1,14 +1,13 @@
 ## Installation
-First clone the repository using ```git clone```. Then run by any of the methods.
-
-### Using Anaconda :
+First clone the repository using ```git clone```. Run either using:
+### Anaconda :
 ```
 $ conda create -n rvs python=3
 $ source activate rvs
 $ pip install -r requirements.txt
 ```
-### Using Virtualenv (python 3): 
-Open the ReviewSystem-master folder then type:
+### Virtualenv (python 3): 
+In the ReviewSystem-master folder:
 ```
 $ virtualenv ReviewSystem
 $ . ReviewSystem/bin/activate
@@ -17,9 +16,7 @@ $ touch review_project/ratings/migrations/__init__.py
 ```
 
 ## Running the app locally
-
-After successfully installing the app, running the app locally requires the user to migrate changes and create databases. Open the review_system folder and type in the following:
-
+In review_system folder:
 ```
 $ python manage.py makemigrations
 $ python manage.py migrate
