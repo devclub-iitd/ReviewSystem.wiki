@@ -16,15 +16,15 @@ $ touch review_project/ratings/migrations/__init__.py
 ```
 
 ## Running the app locally
-In review_system folder:
+Setting up Database models:
 ```
 $ python manage.py makemigrations
 $ python manage.py migrate
 $ python manage.py runserver
 ```
 
-For subsequent executions, just write:
+Running the app:
 ```
-$python manage.py runserver
+$ python manage.py runserver
 ```
 <!--Enter image of running server here-->
