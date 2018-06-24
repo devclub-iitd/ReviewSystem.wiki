@@ -7,7 +7,6 @@ $ source activate rvs
 $ pip install -r requirements.txt
 ```
 ### Virtualenv (python 3): 
-In the ReviewSystem-master folder:
 ```
 $ virtualenv ReviewSystem
 $ . ReviewSystem/bin/activate
