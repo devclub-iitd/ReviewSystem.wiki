@@ -1,4 +1,4 @@
-## Installation
+## Setting Up the app
 First clone the repository using ```git clone```. Run either using:
 ### Anaconda :
 ```
