@@ -7,7 +7,7 @@ $ conda create -n rvs python=3
 $ source activate rvs
 $ pip install -r requirements.txt
 ```
-### Using Virtualenv : 
+### Using Virtualenv (python 3): 
 Open the ReviewSystem-master folder then type:
 ```
 $ virtualenv ReviewSystem
@@ -15,13 +15,6 @@ $ . ReviewSystem/bin/activate
 $ pip install -r requirements.txt
 $ touch review_project/ratings/migrations/__init__.py
 ```
-### Other Methods:
-If you are using any other methods than the above two, then manually install the software given in requirements.txt<br>
-Now create a folder named <i>migrations</i> in the folder <i>ratings</i>. <br>Make an empty python file inside and name it as <i>\_\_init\_\_.py</i>.<br><b>Do note that there are double underscores on each side of 'init'</b> 
-
-
-
-
 
 ## Running the app locally
 
