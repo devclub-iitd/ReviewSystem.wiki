@@ -1,5 +1,5 @@
 ## Setting Up the app
-First clone the repository using ```git clone```. Run either using:
+After cloning the repository, run either using:
 ### Anaconda :
 ```
 $ conda create -n rvs python=3
