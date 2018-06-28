@@ -24,6 +24,6 @@ Review System is designed to do the following:
 <li>The Ratings and Reviews once submitted gets encrypted and stored in the database.
 <li>When showing to the user, the Ratings and Reviews get decrypted.</li>
 <li>This model allows no data leaks even if the database gets breached</li>
-
+  
 
  
